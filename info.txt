@@ -1,3 +1,4 @@
 Tsarik Ulyana Sergeevna
 Это основная ветка
 Это ветка feature-A. Добавлены новые изменения
+Это изменения из ветки feature-B
